@@ -2,19 +2,16 @@
 name: rebook-engine
 description: >
   Reusable client template for a headshot or corporate photography business. Turns a book of
-  past clients into repeat bookings: works out which clients are due for an annual refresh or a
-  new-hire top-up, reaching out before the anniversary so it lands in their budget, suppresses
-  anyone contacted too recently or snoozed so you never nag your best clients, ranks the due
-  list so your scarce outreach hour goes to the highest-value warm clients first, and drafts the
-  re-engagement email. Bootstraps its client list from the shoot folders Shoot Day Commander and
-  Gallery Delivery Kit already produced, or from a plain CSV you type in. State lives in one
-  clients.csv, no database or connectors. Approval gate before any client-facing message goes
-  out; draft-only. Trigger on "who should I rebook", "who's due for a refresh", "which clients
-  haven't I shot in a while", "which past clients are overdue", "annual refresh outreach",
-  "new-hire top-up", "work my client list", "chase repeat business", "who can I follow up with",
-  "build my client list", "import my shoot history", "rebook my clients", or "who hasn't booked
-  in a year". Always use this skill for the full rebook workflow — the timing and suppression
-  are a decision that has to run in code, not by gut, or you end up nagging the wrong clients.
+  past clients into repeat bookings: works out which clients are due for an annual refresh or
+  new-hire top-up, reaches out before the anniversary so it lands in their budget, suppresses
+  anyone contacted recently or snoozed so you never nag your best clients, ranks the due list
+  so your outreach hour goes to the highest-value warm clients, and drafts the re-engagement
+  email. Bootstraps its client list from the shoot folders Shoot Day Commander and Gallery
+  Delivery Kit produce, or a plain CSV you type in. State in one clients.csv, no connectors,
+  draft-only. Trigger on "who should I rebook", "who's due for a refresh", "which past clients
+  are overdue", "new-hire top-up", "work my client list", "import my shoot history", or "who
+  hasn't booked in a year". Always use this skill for the full rebook workflow — the timing
+  and suppression have to run in code, or you nag the wrong clients.
 compatibility: >
   No connectors required. Python 3 (standard library only, no pip install) for the two bundled
   scripts. State lives in one plain clients.csv the photographer owns. Reads the per-shoot
