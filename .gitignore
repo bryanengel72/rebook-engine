@@ -1,0 +1,33 @@
+# ============================================================
+# CLIENT DATA. This is the most important file in the repo.
+# clients.csv is the whole book of business — company names,
+# contacts, emails, what they paid. Never commit one to a
+# public repo.
+# ============================================================
+clients*.csv
+*.clients.csv
+shoots/
+rebook/
+report*.txt
+
+# Keep the sample data that ships with the repo
+!examples/
+!examples/*
+
+# LEARNINGS.md accumulates real client names, cadences and
+# conversion data once the skill has run. It ships empty; a used
+# copy is client data. Uncomment the next line in a client clone:
+# LEARNINGS.md
+
+# Config with a real photographer's details
+config.yml
+config.yaml
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+__pycache__/
+*.pyc

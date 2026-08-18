@@ -1,0 +1,10 @@
+company,contact_name,contact_email,last_shoot_date,shoot_type,headcount,cadence_months,value,status,last_contacted,next_action_date,notes
+Meridian Law,Dana Reyes,dana@meridian.example,2025-06-10,Corporate headshots,42,12,16800,Active,,,Annual client, rebooked twice
+Northgate Partners,Sam Whitfield,sam@northgate.example,2025-09-02,Corporate headshots,12,12,4800,Active,,,New coordinator as of March
+Aperture Fund,Lena Cho,lena@aperture.example,2025-03-15,Executive portraits,8,12,6400,Active,,,High-value execs
+Brightwood Clinic,Priya Nair,priya@brightwood.example,2026-04-01,Team headshots,20,12,,Active,,,Shot this spring
+Vertex Robotics,Marcus Webb,marcus@vertex.example,2025-07-20,Corporate headshots,30,6,12000,Active,2026-08-05,,Fast-growing, wants frequent top-ups
+Cascade Ventures,Ana Reis,ana@cascade.example,2025-05-01,Team headshots,15,12,,Snoozed,,2026-11-01,Asked to circle back in Q4
+Summit Advisory,Yuki Tanaka,yuki@summit.example,2025-01-05,Executive portraits,6,24,7200,Active,,,Only refreshes every 2 years
+Ironside Mfg,Kwame Osei,kwame@ironside.example,2024-02-10,Corporate headshots,25,12,10000,Active,,,Two years cold, worth a reconnect
+Lumen Design,Chloe Bennett,chloe@lumen.example,2025-04-01,Team headshots,18,12,,Declined,2026-05-10,,Went in-house
