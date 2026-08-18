@@ -27,7 +27,7 @@ You do not need to know how to code, and you do not need to open a terminal.
 
 ### Step 1 — Download the skill
 
-**[Download rebook-engine.zip](https://github.com/bryanengel72/rebook-engine/releases/latest/download/rebook-engine.zip)** — one file, about 40 KB.
+**[Download rebook-engine.zip](https://github.com/bryanengel72/rebook-engine/releases/latest/download/rebook-engine.zip)** — one file, about 32 KB.
 
 **Leave it zipped for now.** Do not double-click it yet. Which path you take
 next decides whether you unzip it at all.
